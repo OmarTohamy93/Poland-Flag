@@ -1,0 +1,26 @@
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    width: 900px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+.flag-top-part {
+    flex: 1;
+    background-color: #FFFFFF;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.flag-bottom-part {
+    flex: 1;
+    background-color: #DC143C;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
